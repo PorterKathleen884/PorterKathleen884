@@ -1,16 +1,27 @@
-## Hi there 👋
+# Good evening, I'm PorterKathleen884 📷
 
-<!--
-**PorterKathleen884/PorterKathleen884** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · PHP
 
-Here are some ideas to get you started:
+> Always tinkering. | Database engineer | C++ | native Dutch, fluent Mandarin 🍵 ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** TypeScript & Node.js, JavaScript & React, C#, Dart, Rust & Linux, C & Linux, Scala
+
+### Away from the keyboard
+
+- Into fermentation and history
+- Always up for a good book recommendation
+
+### About me
+
+- 🔭 Currently building a bot for personal use
+- 🌱 Learning Thai and Bulgarian
+
+### Curious about
+
+- performance
+- developer tooling
+- testing
+
+### Languages
+
+- Learning Hebrew & Danish
